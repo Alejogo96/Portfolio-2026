@@ -1030,7 +1030,7 @@ body[data-page] .cs-carousel__count {
 
 @media (max-width: 768px) {
   body[data-page] .cs-carousel__slide {
-    width: 88%;
+    width: min(88%, var(--nw, 9999px));
   }
 }
 
