@@ -73,7 +73,7 @@ function init() {
   };
   dropdown.querySelectorAll("a.navbar-dropdown-item").forEach((a) => {
     const href = a.getAttribute("href");
-    if (/freelance\/(index\.html)?$/.test(href)) groups.freelance.push({ href, nameEl: a.querySelector(".navbar-dropdown-item__name") });
+    if (/(cooffeel|renueva|bicban)\/(index\.html)?$/.test(href)) groups.freelance.push({ href, nameEl: a.querySelector(".navbar-dropdown-item__name") });
     if (!/(#home|#cv|cv\/(index\.html)?)$/.test(href)) return;
     groups.profile.push({ href, nameEl: a.querySelector(".navbar-dropdown-item__name") });
   });
